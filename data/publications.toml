@@ -1,93 +1,229 @@
-@article{uddin2022thermohydromagnetic,
-  title={Thermohydromagnetic Performance of Water--Alumina Nanofluid in a Trapezoidal Vessel},
-  author={Uddin, Md J and Arifuzzaman, Md and Rahman, Mohammad M},
-  journal={Journal of Thermophysics and Heat Transfer},
-  volume={36},
-  number={1},
-  pages={28--39},
-  year={2022},
-  publisher={American Institute of Aeronautics and Astronautics}
-}
+# Publications for Md Arifuzzaman (newest first)
+# `selected = true` shows an entry in the Selected Publications block on the home page.
+# Lines marked "CHECK" need a detail only you know.
 
-@article{akter2020stability,
-  title={On the Stability of Volterra Direct Quadrature Method for Nonlinear Volterra-Hammerstein Integral Equation},
-  author={Akter, Mosammat Arifa and Arifiuzzaman, Md and Sultana, Shirin and Parvin, Masuma},
-  journal={Journal of Advanced Research in Dynamical and Control Systems},
-  volume={12},
-  number={2},
-  pages={873--881},
-  year={2020}
-}
-
-@article{arifuzzaman2017pressure,
-  title={Pressure-driven Flow Instability with Convective Heat Transfer through a Rotating Curved Square Duct with Strong Curvature},
-  author={Arifuzzaman, Md and Islam, Muhammad Minarul and Paul, Sanjit Kumar and Mondal, Rabindra Nath},
-  journal={Current Journal of Applied Science and Technology},
-  volume={23},
-  number={2},
-  pages={1--18},
-  year={2017}
-}
-
-@article{islam2017numerical,
-  title={Numerical study of unsteady fluid flow and heat transfer through a rotating curved rectangular channel},
-  author={Islam, Md Zohurul and Arifuzzaman, Md and Mondal, Rabindra Nath},
-  journal={Ganit: Journal of Bangladesh Mathematical Society},
-  volume={37},
-  pages={73--92},
-  year={2017}
-}
-
-@article{ahmeda2017mathematical,
-  title={A mathematical modeling and dynamical features in the spreading of virus infectious diseases},
-  author={Ahmeda, Shohel and Rahmanb, Sumaiya and Arifuzzamanc, Md},
-  journal={Int. J. Adv. Appl. Math. and Mech},
-  volume={5},
-  number={1},
-  pages={88--98},
-  year={2017}
-}
-
-@article{dash2018usage,
-  title={Usage of mathematics tools with example in electrical and electronic engineering},
-  author={Dash, Protima and Zohora, FT and Rahaman, M and Hasan, Md Mehedi and Arifuzzaman, Md},
-  journal={American Scientific Research Journal for Engineering, Technology, and Sciences (ASRJETS)},
-  volume={46},
-  number={1},
-  pages={178--188},
-  year={2018}
-}
-
-@misc{arifuzzaman2017finite,
-  title={Finite Difference Solution Of Unsteady Free Convection Heat And Mass Transfer Flow Past A Vertical Plate},
-  author={Arifuzzaman, M. \& Mondal, R. N.},
-  journal={Daffodil International University Journal Of Science And Technology},
-  volume={12},
-  number={1},
-  pages={31--43},
-  url={https://www.researchgate.net/publication/342380794\_Finite\_Difference\_Solution\_of\_Unsteady\_Free\_Convection\_Heat\_and\_Mass\_Transfer\_Flow\_past\_a\_Vertical\_Plate},
-  year={2017},
-  publisher={Daffodil International University}
-}
-
-@article{arifuzzaman2021convective,
-  title={Convective flow of alumina--water nanofluid in a square vessel in presence of the exothermic chemical reaction and hydromagnetic field},
-  author={Arifuzzaman, M and Uddin, MJ},
-  journal={Results in Engineering},
-  volume={10},
-  pages={100226},
-  year={2021},
-  publisher={Elsevier}
-}
-
-@article{arifuzzaman2024understanding,
-  title={Understanding Cardiovascular Dynamics: Insights from Data Driven Nonlinear Hyperelastic Wall Modeling in Pulmonary Arteries},
-  author={Arifuzzaman, Md and Olufsen, Mette S and Haider, Mansoor A},
-  year={2024}
-}
-
+[[publication]]
+title = "Geometry-Driven Changes in Pressure and Flow Dynamics in Control and Coarcted Aortic Hemodynamics"  # CHECK: "Coarcted" → "Coarctated"?
+authors = "Md Arifuzzaman, Mette S. Olufsen, Mansoor A. Haider"
+venue = "In preparation"  # CHECK: or "Submitted to <journal>"
+year = 2026
+selected = true
+doi = ""
+pdf = ""
+code = ""
+abstract = """
+We develop a one-dimensional fluid dynamics model of pulsatile blood flow in the large \
+arteries of control (sham) and coarctated pigs, with structured-tree outflow boundary \
+conditions and a smoothly tapered representation of the stenosis. Using wave intensity \
+analysis and reflection coefficients across the aortic network, we quantify how the \
+coarctation alters forward and backward wave propagation and pressure distribution, and \
+we use a virtually repaired geometry to assess how much of the hemodynamic change is \
+reversed when the narrowing is removed.
+"""
+bibtex = """
 @article{arifuzzaman2026geometry,
-  title={Geometry-Driven Changes in Pressure and Flow Dynamics in Control and Coarcted Aortic Hemodynamics},
-  author={Arifuzzaman, Md and Olufsen, Mette and Haider, Mansoor},
-  year={2026}
+  title  = {Geometry-Driven Changes in Pressure and Flow Dynamics in Control and Coarcted Aortic Hemodynamics},
+  author = {Arifuzzaman, Md and Olufsen, Mette S. and Haider, Mansoor A.},
+  year   = {2026}
 }
+"""
+
+[[publication]]
+title = "Understanding Cardiovascular Dynamics: Insights from Data Driven Nonlinear Hyperelastic Wall Modeling in Pulmonary Arteries"
+authors = "Md Arifuzzaman, Mette S. Olufsen, Mansoor A. Haider"
+venue = ""  # CHECK: where did this appear? (conference abstract, poster, preprint?)
+year = 2024
+selected = true
+doi = ""
+pdf = ""
+code = ""
+abstract = """
+We extend the two-layer Holzapfel–Gasser–Ogden (HGO) hyperelastic wall model to tapered \
+arterial geometries and fit it to experimental pressure–diameter data from pulmonary \
+arteries, linking wall microstructure (collagen fiber orientation) to the vessel's \
+nonlinear mechanical response.
+"""  # CHECK: replace with your actual abstract
+bibtex = """
+@article{arifuzzaman2024understanding,
+  title  = {Understanding Cardiovascular Dynamics: Insights from Data Driven Nonlinear Hyperelastic Wall Modeling in Pulmonary Arteries},
+  author = {Arifuzzaman, Md and Olufsen, Mette S. and Haider, Mansoor A.},
+  year   = {2024}
+}
+"""
+
+[[publication]]
+title = "Thermohydromagnetic Performance of Water–Alumina Nanofluid in a Trapezoidal Vessel"
+authors = "Md J. Uddin, Md Arifuzzaman, Mohammad M. Rahman"
+venue = "Journal of Thermophysics and Heat Transfer, 36(1), 28–39"
+year = 2022
+selected = true
+doi = ""  # CHECK: add DOI from the journal page
+pdf = ""
+code = ""
+abstract = ""
+bibtex = """
+@article{uddin2022thermohydromagnetic,
+  title     = {Thermohydromagnetic Performance of Water--Alumina Nanofluid in a Trapezoidal Vessel},
+  author    = {Uddin, Md J. and Arifuzzaman, Md and Rahman, Mohammad M.},
+  journal   = {Journal of Thermophysics and Heat Transfer},
+  volume    = {36},
+  number    = {1},
+  pages     = {28--39},
+  year      = {2022},
+  publisher = {American Institute of Aeronautics and Astronautics}
+}
+"""
+
+[[publication]]
+title = "Convective flow of alumina–water nanofluid in a square vessel in presence of the exothermic chemical reaction and hydromagnetic field"
+authors = "Md Arifuzzaman, Md J. Uddin"
+venue = "Results in Engineering, 10, 100226"
+year = 2021
+selected = false
+doi = ""  # CHECK: add DOI from the journal page
+pdf = ""
+code = ""
+abstract = ""
+bibtex = """
+@article{arifuzzaman2021convective,
+  title     = {Convective flow of alumina--water nanofluid in a square vessel in presence of the exothermic chemical reaction and hydromagnetic field},
+  author    = {Arifuzzaman, Md and Uddin, Md J.},
+  journal   = {Results in Engineering},
+  volume    = {10},
+  pages     = {100226},
+  year      = {2021},
+  publisher = {Elsevier}
+}
+"""
+
+[[publication]]
+title = "On the Stability of Volterra Direct Quadrature Method for Nonlinear Volterra-Hammerstein Integral Equation"
+authors = "Mosammat Arifa Akter, Md Arifuzzaman, Shirin Sultana, Masuma Parvin"
+venue = "Journal of Advanced Research in Dynamical and Control Systems, 12(2), 873–881"
+year = 2020
+selected = false
+doi = ""
+pdf = ""
+code = ""
+abstract = ""
+bibtex = """
+@article{akter2020stability,
+  title   = {On the Stability of Volterra Direct Quadrature Method for Nonlinear Volterra-Hammerstein Integral Equation},
+  author  = {Akter, Mosammat Arifa and Arifuzzaman, Md and Sultana, Shirin and Parvin, Masuma},
+  journal = {Journal of Advanced Research in Dynamical and Control Systems},
+  volume  = {12},
+  number  = {2},
+  pages   = {873--881},
+  year    = {2020}
+}
+"""
+
+[[publication]]
+title = "Usage of mathematics tools with example in electrical and electronic engineering"
+authors = "Protima Dash, F. T. Zohora, M. Rahaman, Md Mehedi Hasan, Md Arifuzzaman"
+venue = "American Scientific Research Journal for Engineering, Technology, and Sciences (ASRJETS), 46(1), 178–188"
+year = 2018
+selected = false
+doi = ""
+pdf = ""
+code = ""
+abstract = ""
+bibtex = """
+@article{dash2018usage,
+  title   = {Usage of mathematics tools with example in electrical and electronic engineering},
+  author  = {Dash, Protima and Zohora, F. T. and Rahaman, M. and Hasan, Md Mehedi and Arifuzzaman, Md},
+  journal = {American Scientific Research Journal for Engineering, Technology, and Sciences (ASRJETS)},
+  volume  = {46},
+  number  = {1},
+  pages   = {178--188},
+  year    = {2018}
+}
+"""
+
+[[publication]]
+title = "Pressure-driven Flow Instability with Convective Heat Transfer through a Rotating Curved Square Duct with Strong Curvature"
+authors = "Md Arifuzzaman, Muhammad Minarul Islam, Sanjit Kumar Paul, Rabindra Nath Mondal"
+venue = "Current Journal of Applied Science and Technology, 23(2), 1–18"
+year = 2017
+selected = false
+doi = ""
+pdf = ""
+code = ""
+abstract = ""
+bibtex = """
+@article{arifuzzaman2017pressure,
+  title   = {Pressure-driven Flow Instability with Convective Heat Transfer through a Rotating Curved Square Duct with Strong Curvature},
+  author  = {Arifuzzaman, Md and Islam, Muhammad Minarul and Paul, Sanjit Kumar and Mondal, Rabindra Nath},
+  journal = {Current Journal of Applied Science and Technology},
+  volume  = {23},
+  number  = {2},
+  pages   = {1--18},
+  year    = {2017}
+}
+"""
+
+[[publication]]
+title = "Numerical study of unsteady fluid flow and heat transfer through a rotating curved rectangular channel"
+authors = "Md Zohurul Islam, Md Arifuzzaman, Rabindra Nath Mondal"
+venue = "Ganit: Journal of Bangladesh Mathematical Society, 37, 73–92"
+year = 2017
+selected = false
+doi = ""
+pdf = ""
+code = ""
+abstract = ""
+bibtex = """
+@article{islam2017numerical,
+  title   = {Numerical study of unsteady fluid flow and heat transfer through a rotating curved rectangular channel},
+  author  = {Islam, Md Zohurul and Arifuzzaman, Md and Mondal, Rabindra Nath},
+  journal = {Ganit: Journal of Bangladesh Mathematical Society},
+  volume  = {37},
+  pages   = {73--92},
+  year    = {2017}
+}
+"""
+
+[[publication]]
+title = "Finite Difference Solution of Unsteady Free Convection Heat and Mass Transfer Flow past a Vertical Plate"
+authors = "Md Arifuzzaman, Rabindra Nath Mondal"
+venue = "Daffodil International University Journal of Science and Technology, 12(1), 31–43"
+year = 2017
+selected = false
+doi = ""
+pdf = "https://www.researchgate.net/publication/342380794_Finite_Difference_Solution_of_Unsteady_Free_Convection_Heat_and_Mass_Transfer_Flow_past_a_Vertical_Plate"
+code = ""
+abstract = ""
+bibtex = """
+@article{arifuzzaman2017finite,
+  title     = {Finite Difference Solution of Unsteady Free Convection Heat and Mass Transfer Flow past a Vertical Plate},
+  author    = {Arifuzzaman, Md and Mondal, Rabindra Nath},
+  journal   = {Daffodil International University Journal of Science and Technology},
+  volume    = {12},
+  number    = {1},
+  pages     = {31--43},
+  year      = {2017},
+  publisher = {Daffodil International University}
+}
+"""
+
+[[publication]]
+title = "A mathematical modeling and dynamical features in the spreading of virus infectious diseases"
+authors = "Shohel Ahmed, Sumaiya Rahman, Md Arifuzzaman"
+venue = "International Journal of Advances in Applied Mathematics and Mechanics, 5(1), 88–98"
+year = 2017
+selected = false
+doi = ""
+pdf = ""
+code = ""
+abstract = ""
+bibtex = """
+@article{ahmed2017mathematical,
+  title   = {A mathematical modeling and dynamical features in the spreading of virus infectious diseases},
+  author  = {Ahmed, Shohel and Rahman, Sumaiya and Arifuzzaman, Md},
+  journal = {International Journal of Advances in Applied Mathematics and Mechanics},
+  volume  = {5},
+  number  = {1},
+  pages   = {88--98},
+  year    = {2017}
+}
+"""
