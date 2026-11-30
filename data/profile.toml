@@ -1,41 +1,62 @@
-# ================================================================
-# EDIT THIS FILE TO PERSONALIZE YOUR WEBSITE
-# ================================================================
-# Site-wide identity, links, appearance, and feature switches live here.
-# Content pages remain independent Markdown files inside content/.
+# Site profile for Md Arifuzzaman
+# Lines marked "CHECK" need a detail only you know. Fill them in before committing.
 
 name = "Md Arifuzzaman"
-title = "PhD Student in Applied Mathematics"
+title = "Ph.D. Candidate in Mathematics"
 institution = "North Carolina State University"
 department = "Department of Mathematics"
-email = "marifuz@university.edu"
-# location = "Raleigh, State"
-avatar = "images/avatar.svg"
-avatar_alt = "Profile portrait"
+email = ""  # CHECK: put your real address here (e.g. your NC State email)
+# location = "Raleigh, NC"
+avatar = "images/avatar.svg"  # CHECK: replace with a photo, e.g. "images/arif.jpg" in static/images/
+avatar_alt = "Portrait of Md Arifuzzaman"
 
-# Keep this short: usually 2-4 sentences.
-about = "I am a graduate student interested in applied mathematics and scientific computing. My work focuses on developing scalable computational methods for challenging problems in science and engineering."
+about = """
+I am a Ph.D. candidate in Mathematics at North Carolina State University, advised by \
+Mette Olufsen and Mansoor Haider. I build mathematical and computational models of the \
+cardiovascular system, with a focus on aortic coarctation (CoA), a congenital narrowing \
+of the aorta. My dissertation, "Modeling Hemodynamics and Tissue Mechanics in Aortic \
+Coarctation," brings together two pieces: one-dimensional fluid dynamics models of \
+pulsatile blood flow in large arteries, and hyperelastic models of the arterial wall.
+
+On the flow side, I use 1D network models with structured-tree outflow boundary conditions \
+to compare healthy (sham) and coarctated porcine aortas, and I use wave intensity analysis \
+and reflection coefficients to show how the narrowing reshapes pressure and flow waves, \
+including after a virtual repair of the stenosis. On the tissue side, I extend the \
+two-layer Holzapfel–Gasser–Ogden (HGO) constitutive model to tapered vessel geometries and \
+fit it to experimental pressure–diameter data.
+"""
 
 education = [
-  "Ph.D. in Applied Mathematics, Your University (expected 20XX)",
-  "M.S. in Mathematics, Previous University (20XX)"
+  "Ph.D. in Mathematics, North Carolina State University, 2026",
+  # "M.S. in Mathematics, CHECK university, CHECK year",
+  # "B.S. in Mathematics, CHECK university, CHECK year",
 ]
 
 research_interests = [
-  "Numerical linear algebra",
-  "Scientific computing",
-  "Optimization",
-  "Randomized algorithms"
+  "Cardiovascular hemodynamics",
+  "1D models of blood flow in arterial networks",
+  "Arterial wall mechanics and hyperelasticity (HGO model)",
+  "Wave intensity analysis",
+  "Parameter estimation and sensitivity analysis",
+  "Scientific computing (C++, MATLAB)",
 ]
 
-# PDF shown as a navigation tab. Replace static/files/cv.pdf with your CV.
-cv = "files/cv.pdf"
+cv = "files/cv.pdf"  # CHECK: upload your own CV to static/files/cv.pdf
 cv_label = "CV"
 
 [site]
-description = "Academic website of Your Name, PhD student in applied mathematics."
-keywords = ["applied mathematics", "scientific computing", "numerical linear algebra"]
-default_theme = "system" # system, light, or dark
+description = "Academic website of Md Arifuzzaman, Ph.D. candidate in Mathematics at NC State University, working on cardiovascular hemodynamics and arterial wall mechanics."
+keywords = [
+  "Md Arifuzzaman",
+  "applied mathematics",
+  "hemodynamics",
+  "coarctation of the aorta",
+  "1D blood flow modeling",
+  "arterial wall mechanics",
+  "HGO model",
+  "NC State",
+]
+default_theme = "system"
 enable_search = true
 enable_back_to_top = true
 show_selected_publications = true
@@ -45,20 +66,19 @@ attribution_name = "Harshit Bhatt"
 attribution_url = "https://bhattharshit.github.io/"
 
 [appearance]
-# Choose circle or square.
 avatar_shape = "circle"
 sidebar_width = "196px"
 content_width = "1040px"
 page_width = "900px"
-accent_light = "#1d5f8a"
-accent_light_hover = "#154866"
-accent_dark = "#8cc7ef"
-accent_dark_hover = "#b7ddf8"
+# NC State red accents (swap back to blue if you prefer: #1d5f8a / #154866 / #8cc7ef / #b7ddf8)
+accent_light = "#CC0000"
+accent_light_hover = "#990000"
+accent_dark = "#FF6B6B"
+accent_dark_hover = "#FF9A9A"
 
-# Leave a URL empty ("") to hide that profile link.
 [social]
-github = ""
-scholar = ""
-orcid = ""
-linkedin = ""
+github = "https://github.com/Arifuzzaman23"
+scholar = ""   # CHECK: Google Scholar profile URL, if you have one
+orcid = ""     # CHECK: ORCID URL, if you have one
+linkedin = ""  # CHECK: LinkedIn URL, if you want it shown
 website = ""
