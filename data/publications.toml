@@ -1,67 +1,43 @@
-# Example publication data. Replace these entries with your own work.
-# selected = true displays an item in the Selected Publications block on the homepage.
+# Publications for Md Arifuzzaman
+# `selected = true` shows an entry in the Selected Publications block on the home page.
+# Copy the commented block at the bottom to add more papers, posters or talks.
 
 [[publication]]
-title = "A Sample Paper on Scalable Scientific Computing"
-authors = "Your Name, Collaborator One, and Collaborator Two"
-venue = "Journal of Computational Methods"
+title = "One-dimensional hemodynamic modeling of aortic coarctation in a porcine model"  # CHECK: use your paper's working title
+authors = "Md Arifuzzaman, Mansoor Haider, Mette S. Olufsen"  # CHECK: full author list and order
+venue = "In preparation"
 year = 2026
 selected = true
-doi = "https://doi.org/10.0000/example.2026.001"
-pdf = ""
-code = ""
-abstract = "A concise example entry showing how publications are rendered from a small data file."
-bibtex = """@article{yourname2026sample,
-  title   = {A Sample Paper on Scalable Scientific Computing},
-  author  = {Your Name and Collaborator One and Collaborator Two},
-  journal = {Journal of Computational Methods},
-  year    = {2026}
-}"""
-
-[[publication]]
-title = "Algorithms for Large Matrix Problems"
-authors = "Your Name and Collaborator One"
-venue = "Proceedings of an Example Conference"
-year = 2025
-selected = true
-doi = ""
-pdf = ""
-code = "https://github.com/"
-abstract = "An example conference publication with a code link."
-bibtex = """@inproceedings{yourname2025randomized,
-  title     = {Algorithms for Large Matrix Problems},
-  author    = {Your Name and Collaborator One},
-  booktitle = {Proceedings of an Example Conference},
-  year      = {2025}
-}"""
-
-[[publication]]
-title = "An Example Earlier Publication"
-authors = "Your Name"
-venue = "Applied Mathematics Letters"
-year = 2024
-selected = false
 doi = ""
 pdf = ""
 code = ""
-abstract = "A third example showing reverse-chronological publication ordering."
+abstract = """
+We develop a one-dimensional fluid dynamics model of pulsatile blood flow in the large \
+arteries of sham and coarctated (CoA) pigs, with structured-tree outflow boundary \
+conditions and a smoothly tapered representation of the stenosis. Using wave intensity \
+analysis and reflection coefficients across the aortic network, we quantify how the \
+coarctation alters forward and backward wave propagation and pressure distribution, and \
+we use a virtually repaired geometry to assess how much of the hemodynamic change is \
+reversed when the narrowing is removed.
+"""
 bibtex = ""
 
-[[publication]]
-title = "Sample Paper on Scalable Scientific Computing"
-authors = "Your Name, Collaborator One, and Collaborator Two"
-venue = "Journal of Computational Methods"
-year = 2026
-selected = true
-doi = "https://doi.org/10.0000/example.2026.001"
-pdf = ""
-code = ""
-abstract = "A concise example entry showing how publications are rendered from a small data file."
-bibtex = """@article{yourname2026sample,
-  title   = {A Sample Paper on Scalable Scientific Computing},
-  author  = {Your Name and Collaborator One and Collaborator Two},
-  journal = {Journal of Computational Methods},
-  year    = {2026}
-}"""
-
-
+# [[publication]]
+# title = ""
+# authors = "Md Arifuzzaman, ..."
+# venue = ""
+# year = 2026
+# selected = true
+# doi = ""
+# pdf = ""
+# code = ""
+# abstract = """
+# """
+# bibtex = """
+# @article{arifuzzaman2026key,
+#   title   = {},
+#   author  = {Arifuzzaman, Md and ...},
+#   journal = {},
+#   year    = {2026}
+# }
+# """
