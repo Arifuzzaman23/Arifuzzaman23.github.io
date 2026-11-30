@@ -16,10 +16,7 @@ Mette Olufsen and Mansoor Haider. I build mathematical and computational models 
 cardiovascular system, with a focus on aortic coarctation (CoA), a congenital narrowing \
 of the aorta. My dissertation, "Modeling Hemodynamics and Tissue Mechanics in Aortic \
 Coarctation," brings together two pieces: one-dimensional fluid dynamics models of \
-pulsatile blood flow in large arteries, and hyperelastic models of the arterial wall.
-
-On the flow side, I use 1D network models with structured-tree outflow boundary conditions \
-to compare healthy (sham) and coarctated porcine aortas,  On the tissue side, I extend the \
+blood flow. On the tissue side, I extend the \
 two-layer Holzapfel–Gasser–Ogden (HGO) constitutive model to tapered vessel geometries and \
 fit it to experimental pressure–diameter data.
 """
