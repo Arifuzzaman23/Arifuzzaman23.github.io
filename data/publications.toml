@@ -1,43 +1,93 @@
-# Publications for Md Arifuzzaman
-# `selected = true` shows an entry in the Selected Publications block on the home page.
-# Copy the commented block at the bottom to add more papers, posters or talks.
+@article{uddin2022thermohydromagnetic,
+  title={Thermohydromagnetic Performance of Water--Alumina Nanofluid in a Trapezoidal Vessel},
+  author={Uddin, Md J and Arifuzzaman, Md and Rahman, Mohammad M},
+  journal={Journal of Thermophysics and Heat Transfer},
+  volume={36},
+  number={1},
+  pages={28--39},
+  year={2022},
+  publisher={American Institute of Aeronautics and Astronautics}
+}
 
-[[publication]]
-title = "One-dimensional hemodynamic modeling of aortic coarctation in a porcine model"  # CHECK: use your paper's working title
-authors = "Md Arifuzzaman, Mansoor Haider, Mette S. Olufsen"  # CHECK: full author list and order
-venue = "In preparation"
-year = 2026
-selected = true
-doi = ""
-pdf = ""
-code = ""
-abstract = """
-We develop a one-dimensional fluid dynamics model of pulsatile blood flow in the large \
-arteries of sham and coarctated (CoA) pigs, with structured-tree outflow boundary \
-conditions and a smoothly tapered representation of the stenosis. Using wave intensity \
-analysis and reflection coefficients across the aortic network, we quantify how the \
-coarctation alters forward and backward wave propagation and pressure distribution, and \
-we use a virtually repaired geometry to assess how much of the hemodynamic change is \
-reversed when the narrowing is removed.
-"""
-bibtex = ""
+@article{akter2020stability,
+  title={On the Stability of Volterra Direct Quadrature Method for Nonlinear Volterra-Hammerstein Integral Equation},
+  author={Akter, Mosammat Arifa and Arifiuzzaman, Md and Sultana, Shirin and Parvin, Masuma},
+  journal={Journal of Advanced Research in Dynamical and Control Systems},
+  volume={12},
+  number={2},
+  pages={873--881},
+  year={2020}
+}
 
-# [[publication]]
-# title = ""
-# authors = "Md Arifuzzaman, ..."
-# venue = ""
-# year = 2026
-# selected = true
-# doi = ""
-# pdf = ""
-# code = ""
-# abstract = """
-# """
-# bibtex = """
-# @article{arifuzzaman2026key,
-#   title   = {},
-#   author  = {Arifuzzaman, Md and ...},
-#   journal = {},
-#   year    = {2026}
-# }
-# """
+@article{arifuzzaman2017pressure,
+  title={Pressure-driven Flow Instability with Convective Heat Transfer through a Rotating Curved Square Duct with Strong Curvature},
+  author={Arifuzzaman, Md and Islam, Muhammad Minarul and Paul, Sanjit Kumar and Mondal, Rabindra Nath},
+  journal={Current Journal of Applied Science and Technology},
+  volume={23},
+  number={2},
+  pages={1--18},
+  year={2017}
+}
+
+@article{islam2017numerical,
+  title={Numerical study of unsteady fluid flow and heat transfer through a rotating curved rectangular channel},
+  author={Islam, Md Zohurul and Arifuzzaman, Md and Mondal, Rabindra Nath},
+  journal={Ganit: Journal of Bangladesh Mathematical Society},
+  volume={37},
+  pages={73--92},
+  year={2017}
+}
+
+@article{ahmeda2017mathematical,
+  title={A mathematical modeling and dynamical features in the spreading of virus infectious diseases},
+  author={Ahmeda, Shohel and Rahmanb, Sumaiya and Arifuzzamanc, Md},
+  journal={Int. J. Adv. Appl. Math. and Mech},
+  volume={5},
+  number={1},
+  pages={88--98},
+  year={2017}
+}
+
+@article{dash2018usage,
+  title={Usage of mathematics tools with example in electrical and electronic engineering},
+  author={Dash, Protima and Zohora, FT and Rahaman, M and Hasan, Md Mehedi and Arifuzzaman, Md},
+  journal={American Scientific Research Journal for Engineering, Technology, and Sciences (ASRJETS)},
+  volume={46},
+  number={1},
+  pages={178--188},
+  year={2018}
+}
+
+@misc{arifuzzaman2017finite,
+  title={Finite Difference Solution Of Unsteady Free Convection Heat And Mass Transfer Flow Past A Vertical Plate},
+  author={Arifuzzaman, M. \& Mondal, R. N.},
+  journal={Daffodil International University Journal Of Science And Technology},
+  volume={12},
+  number={1},
+  pages={31--43},
+  url={https://www.researchgate.net/publication/342380794\_Finite\_Difference\_Solution\_of\_Unsteady\_Free\_Convection\_Heat\_and\_Mass\_Transfer\_Flow\_past\_a\_Vertical\_Plate},
+  year={2017},
+  publisher={Daffodil International University}
+}
+
+@article{arifuzzaman2021convective,
+  title={Convective flow of alumina--water nanofluid in a square vessel in presence of the exothermic chemical reaction and hydromagnetic field},
+  author={Arifuzzaman, M and Uddin, MJ},
+  journal={Results in Engineering},
+  volume={10},
+  pages={100226},
+  year={2021},
+  publisher={Elsevier}
+}
+
+@article{arifuzzaman2024understanding,
+  title={Understanding Cardiovascular Dynamics: Insights from Data Driven Nonlinear Hyperelastic Wall Modeling in Pulmonary Arteries},
+  author={Arifuzzaman, Md and Olufsen, Mette S and Haider, Mansoor A},
+  year={2024}
+}
+
+@article{arifuzzaman2026geometry,
+  title={Geometry-Driven Changes in Pressure and Flow Dynamics in Control and Coarcted Aortic Hemodynamics},
+  author={Arifuzzaman, Md and Olufsen, Mette and Haider, Mansoor},
+  year={2026}
+}
