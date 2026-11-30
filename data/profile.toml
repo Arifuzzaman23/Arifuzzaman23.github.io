@@ -19,9 +19,7 @@ Coarctation," brings together two pieces: one-dimensional fluid dynamics models 
 pulsatile blood flow in large arteries, and hyperelastic models of the arterial wall.
 
 On the flow side, I use 1D network models with structured-tree outflow boundary conditions \
-to compare healthy (sham) and coarctated porcine aortas, and I use wave intensity analysis \
-and reflection coefficients to show how the narrowing reshapes pressure and flow waves, \
-including after a virtual repair of the stenosis. On the tissue side, I extend the \
+to compare healthy (sham) and coarctated porcine aortas,  On the tissue side, I extend the \
 two-layer Holzapfel–Gasser–Ogden (HGO) constitutive model to tapered vessel geometries and \
 fit it to experimental pressure–diameter data.
 """
